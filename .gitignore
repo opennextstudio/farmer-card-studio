@@ -1,0 +1,29 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Build & packaging outputs
+build/
+dist/
+tools/tesseract/
+assets/tessdata/*.traineddata
+
+# Local / private customer files and outputs (never commit!)
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+tests/test_private_receipt.py
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
